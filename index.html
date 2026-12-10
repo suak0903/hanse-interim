@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Interim Management: Führungskräfte auf Zeit | HANSE Interim (Entwurf)</title>
+<meta name="description" content="HANSE Interim vermittelt Interim Manager auf Zeit: Zugriff auf über 3.000 funktionserfahrene Führungskräfte aus über 280 Branchen. Redesign-Entwurf.">
+<meta property="og:title" content="HANSE Interim: Top Manager. Auf Zeit.">
+<meta property="og:description" content="Über 3.000 funktionserfahrene Interim Manager aus über 280 Branchen.">
+<meta property="og:image" content="assets/team.webp">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"HANSE Interim","url":"https://hanse-interimmanagement.de/","telephone":"+49 40 323260 0","email":"info@hanse-interimmanagement.de","address":{"@type":"PostalAddress","addressLocality":"Hamburg","addressCountry":"DE"},"slogan":"Top Manager. Auf Zeit.","knowsAbout":["Interim Management","Restrukturierung","Sanierung","Geschäftsführung auf Zeit"],"memberOf":[{"@type":"Organization","name":"AIMP"},{"@type":"Organization","name":"BVMW"},{"@type":"Organization","name":"DDIM"}]}
+</script>
+<style>
+:root{
+  --violet:#4f2d7f; --violet-deep:#2b1748; --violet-ink:#1c0f30; --red:#e92841;
+  --paper:#f6f3ee; --sand:#e3ded7; --ink:#1d1a22; --muted:#5d5866; --white:#fff;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --wrap:min(1240px, calc(100% - 2*clamp(20px,5vw,56px)));
+  --f:"Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--f);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6;-webkit-tap-highlight-color:transparent}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;z-index:200;background:#fff;padding:8px 14px}
+
+/* Kopf */
+.nav{position:sticky;top:0;z-index:90;background:rgba(246,243,238,.94);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(79,45,127,.12)}
+.nav__in{display:flex;align-items:center;justify-content:space-between;height:74px;gap:24px}
+.nav__logo img{height:40px;width:auto}
+.nav__links{display:flex;gap:28px;list-style:none;font-size:15px;font-weight:600}
+.nav__links a{text-decoration:none;color:var(--violet-ink)}
+.nav__links a:hover{color:var(--violet)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:700;font-size:15.5px;text-decoration:none;transition:transform .25s var(--ease),background .25s}
+.btn:hover{transform:scale(1.03)}
+.btn--red{background:var(--red);color:#fff}
+.btn--line{border:2px solid currentColor}
+.nav .btn{padding:11px 18px;font-size:14.5px}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--violet-ink);margin:5px auto;transition:transform .3s}
+.mnav{display:none}
+
+/* Hero */
+.hero{position:relative;background:var(--violet-ink);color:#fff;overflow:hidden}
+.hero__in{display:grid;grid-template-columns:1fr;gap:0}
+.hero__txt{padding:clamp(56px,8vw,110px) 0 clamp(36px,4vw,56px);position:relative;z-index:2;display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,80px);align-items:end}
+.hero__txt .hero__lead{margin-top:0}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#cbb8ec}
+.hero h1{font-size:clamp(46px,7.2vw,104px);line-height:.95;letter-spacing:-.025em;font-weight:800;margin:18px 0 0}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero__lead{font-size:clamp(18px,1.6vw,21px);max-width:31em;margin-top:28px;color:#e8e0f5}
+.hero__cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.hero__cta .btn--line{color:#fff}
+.hero__img{position:relative;margin:0 calc(-1*(100vw - 100%)/2);aspect-ratio:2000/765;max-height:620px;width:100vw;overflow:hidden}
+.hero__img img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;filter:grayscale(1) contrast(1.05);mix-blend-mode:luminosity;opacity:.95}
+.hero__img::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,var(--violet-ink) 0%,rgba(28,15,48,0) 28%),linear-gradient(0deg,rgba(79,45,127,.55),rgba(79,45,127,0) 35%)}
+.hero__team{position:absolute;right:20px;bottom:20px;z-index:2;font-size:13px;color:#d9cdee;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}
+
+/* Zahlen */
+.facts{background:var(--violet);color:#fff}
+.facts__in{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:34px 24px 34px 0;border-right:1px solid rgba(255,255,255,.18)}
+.fact:last-child{border-right:0}
+.fact + .fact{padding-left:28px}
+.fact b{display:block;font-size:clamp(36px,4.2vw,58px);line-height:1;font-weight:800;letter-spacing:-.02em}
+.fact span{display:block;margin-top:8px;font-size:15px;color:#e3d8f4;max-width:16em}
+
+section{scroll-margin-top:80px}
+.sec{padding:clamp(72px,10vw,140px) 0}
+.h2{font-size:clamp(34px,4.6vw,64px);line-height:1.02;letter-spacing:-.02em;font-weight:800;color:var(--violet-ink);max-width:16em}
+.sub{font-size:19px;color:var(--muted);max-width:36em;margin-top:18px}
+
+/* Funktionsfinder */
+.finder{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,90px);margin-top:56px;align-items:start}
+.chips{display:flex;flex-direction:column;gap:10px}
+.chip{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;border-radius:14px;background:#fff;border:1px solid var(--sand);font-weight:700;font-size:clamp(17px,1.5vw,20px);color:var(--violet-ink);transition:background .25s,color .25s,transform .25s var(--ease)}
+.chip:hover{transform:scale(1.015)}
+.chip::after{content:"→";color:var(--red);font-size:20px}
+.chip[aria-pressed="true"]{background:var(--violet);color:#fff;border-color:var(--violet)}
+.chip[aria-pressed="true"]::after{color:#fff}
+.panel{position:sticky;top:110px;background:var(--violet-ink);color:#fff;border-radius:22px;padding:clamp(30px,4vw,52px);min-height:420px;display:flex;flex-direction:column}
+.panel__k{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#cbb8ec;font-weight:700}
+.panel h3{font-size:clamp(28px,3vw,42px);line-height:1.05;margin:14px 0 18px;letter-spacing:-.015em}
+.panel p{color:#e6ddf3;font-size:18px}
+.panel ul{list-style:none;margin:22px 0 0;display:grid;gap:10px}
+.panel li{padding-left:28px;position:relative;color:#fff}
+.panel li::before{content:"";position:absolute;left:0;top:.62em;width:14px;height:3px;background:var(--red)}
+.panel__foot{margin-top:auto;padding-top:30px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.panel__foot small{color:#bfb0d8;font-size:14px}
+.fade{animation:fade .45s var(--ease)}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* Projektstory */
+.story{background:#fff}
+.story__in{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(32px,6vw,90px);align-items:center}
+.story__img{border-radius:22px;overflow:hidden;aspect-ratio:4/3.1}
+.story__img img{width:100%;height:100%;object-fit:cover}
+.story .eyebrow{color:var(--red)}
+.story h2{margin-top:14px}
+.story p{margin-top:18px;color:#3a3542}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.kpi{background:var(--paper);border-radius:14px;padding:18px}
+.kpi b{display:block;font-size:34px;line-height:1;color:var(--violet);font-weight:800}
+.kpi span{display:block;font-size:14px;margin-top:8px;color:var(--muted);line-height:1.4}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn--violet{background:var(--violet);color:#fff}
+.btn--ghost{color:var(--violet);border:2px solid var(--violet)}
+
+/* Warum */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.card{background:#fff;border-radius:20px;padding:34px 30px;border:1px solid var(--sand)}
+.card .num{font-size:15px;font-weight:800;color:var(--red)}
+.card h3{font-size:24px;line-height:1.15;color:var(--violet-ink);margin:14px 0 12px;letter-spacing:-.01em}
+.card p{color:#3a3542;font-size:16.5px}
+.card--doc{display:flex;gap:22px;align-items:flex-start;background:var(--violet-ink);color:#fff;border:0}
+.card--doc img{width:110px;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.35);flex:none}
+.card--doc h3{color:#fff}
+.card--doc p{color:#e2d9f0}
+.card--doc a{color:#fff;font-weight:700}
+
+/* Definition */
+.def{background:var(--violet-deep);color:#fff;position:relative;overflow:hidden}
+.def::before{content:"„";position:absolute;left:-.04em;top:-.32em;font-size:clamp(300px,40vw,620px);line-height:1;color:rgba(255,255,255,.05);font-weight:800}
+.def__in{position:relative}
+.def blockquote{font-size:clamp(28px,3.6vw,52px);line-height:1.15;font-weight:700;letter-spacing:-.015em;max-width:22em}
+.def figcaption{margin-top:28px;color:#cbb8ec;font-size:16px;max-width:40em}
+.def figcaption a{color:#fff}
+
+/* Blog */
+.posts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:50px}
+.post{background:#fff;border-radius:18px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;border:1px solid var(--sand);transition:transform .3s var(--ease)}
+.post:hover{transform:scale(1.02)}
+.post img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.post div{padding:20px 20px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.post time{font-size:13px;color:var(--muted);font-weight:600}
+.post h3{font-size:19px;line-height:1.25;color:var(--violet-ink)}
+.post p{font-size:15px;color:#4a4552}
+.post .more{margin-top:auto;font-weight:700;color:var(--red);font-size:15px}
+
+/* Kontakt */
+.contact{background:var(--violet-ink);color:#fff}
+.contact__in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px)}
+.contact .h2{color:#fff}
+.contact .sub{color:#d8cdea}
+.tel{display:block;font-size:clamp(34px,4vw,56px);font-weight:800;text-decoration:none;margin-top:34px;letter-spacing:-.01em}
+.mail{display:inline-block;margin-top:8px;font-size:19px;color:#d8cdea}
+form{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(26px,3.4vw,44px);display:grid;gap:16px}
+form h3{font-size:26px;color:var(--violet-ink)}
+label{display:grid;gap:6px;font-size:14.5px;font-weight:700;color:var(--violet-ink)}
+input,select{font:inherit;font-weight:400;padding:13px 14px;border:1px solid #cfc8d8;border-radius:10px;background:#fbfafc;color:var(--ink);width:100%}
+.days{display:flex;flex-wrap:wrap;gap:8px}
+.days label{display:flex;align-items:center;gap:6px;font-weight:600;background:var(--paper);padding:8px 12px;border-radius:999px;cursor:pointer}
+.days input{width:auto}
+form .btn{justify-content:center;border:0;cursor:pointer}
+form small{color:var(--muted);font-size:13px}
+.members{display:flex;gap:34px;align-items:center;margin-top:44px;flex-wrap:wrap}
+.members img{height:46px;width:auto;opacity:.9}
+.members span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#bfb0d8;width:100%}
+
+footer{background:#130a22;color:#bfb3d3;padding:46px 0 120px;font-size:14.5px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot nav{display:flex;flex-wrap:wrap;gap:22px}
+.foot a{color:#e5dcf2}
+
+/* Demo-Leiste */
+.demobar{position:fixed;bottom:0;left:0;right:0;z-index:120;background:#130a22;color:#fff;display:flex;align-items:center;justify-content:center;gap:16px;padding:12px 46px 12px 18px;font-size:13.5px;text-align:center;border-top:2px solid var(--red);transform:translateY(100%);animation:demoin .5s .9s var(--ease) forwards}
+@keyframes demoin{to{transform:none}}
+.demobar a{color:#ff8a98;text-decoration:underline;text-underline-offset:2px;font-weight:600}
+.demobar__sep{opacity:.5;margin:0 6px}
+.demobar button{position:absolute;right:12px;background:none;border:0;color:rgba(255,255,255,.6);font-size:24px;cursor:pointer;width:32px;height:32px}
+.demobar.hide{display:none}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}.demobar{transform:none}}
+
+@media(max-width:1020px){
+  .nav__links,.nav .btn{display:none}
+  .burger{display:block}
+  .mnav{position:fixed;inset:74px 0 auto 0;background:var(--paper);z-index:89;padding:18px 24px 28px;border-bottom:1px solid var(--sand);box-shadow:0 20px 40px rgba(0,0,0,.12)}
+  .mnav.open{display:block}
+  .mnav a{display:block;padding:14px 0;font-weight:700;font-size:19px;text-decoration:none;color:var(--violet-ink);border-bottom:1px solid var(--sand)}
+  .mnav .btn{margin-top:18px;border:0;justify-content:center;width:100%;color:#fff}
+  .hero__txt{grid-template-columns:1fr;padding-top:44px}
+  .hero__img{aspect-ratio:auto;height:260px}
+  .hero__img img{object-position:50% 15%}
+  .facts__in{grid-template-columns:repeat(2,1fr)}
+  .fact{border-right:0;border-bottom:1px solid rgba(255,255,255,.18);padding:26px 0}
+  .fact + .fact{padding-left:0}
+  .fact:nth-child(odd){padding-right:16px}
+  .finder,.story__in,.contact__in{grid-template-columns:1fr}
+  .panel{position:static;min-height:0}
+  .why{grid-template-columns:1fr}
+  .posts{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  body{font-size:16.5px}
+  .nav__logo img{height:32px}
+  .posts{grid-template-columns:1fr}
+  .kpis{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .kpi{padding:14px 10px}.kpi b{font-size:26px}.kpi span{font-size:12.5px}
+  .card--doc{flex-direction:column}
+  .demobar{font-size:12.5px;padding:10px 42px 10px 12px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="nav__logo" href="#top" aria-label="HANSE Interim, zur Startseite"><img src="assets/logo.png" alt="HANSE Interim: Top Manager. Auf Zeit." width="450" height="70"></a>
+    <ul class="nav__links">
+      <li><a href="#funktionen">Funktionen</a></li>
+      <li><a href="#projekte">Projektstory</a></li>
+      <li><a href="#warum">Warum HANSE</a></li>
+      <li><a href="#aktuell">Aktuell</a></li>
+    </ul>
+    <a class="btn btn--red" href="#kontakt">Rückruf anfordern</a>
+    <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Mobiles Menü">
+  <a href="#funktionen">Funktionen</a><a href="#projekte">Projektstory</a><a href="#warum">Warum HANSE</a><a href="#aktuell">Aktuell</a>
+  <a class="btn btn--red" href="#kontakt">Rückruf anfordern</a>
+</nav>
+
+<main id="inhalt">
+<section class="hero" id="top">
+  <div class="wrap hero__in">
+    <div class="hero__txt">
+      <div><div class="eyebrow">Interim Management aus Hamburg</div>
+      <h1>Top Manager.<br><em>Auf Zeit.</em></h1></div>
+      <div><p class="hero__lead">Wenn eine Führungsposition plötzlich frei ist oder ein Projekt Erfahrung braucht, die Sie intern nicht haben: Wir stellen Ihnen kurzfristig den passenden Interim Manager an die Seite. Individuell betreut ab dem ersten Kontakt.</p>
+      <div class="hero__cta">
+        <a class="btn btn--red" href="tel:+49403232600">+49 40 323260 0</a>
+        <a class="btn btn--line" href="#funktionen">Welche Funktion suchen Sie?</a>
+      </div></div>
+    </div>
+    <div class="hero__img">
+      <img src="assets/team.webp" alt="Das Team von HANSE Interim" width="2000" height="765" fetchpriority="high">
+      <a class="hero__team" href="https://hanse-interimmanagement.de/unser-unternehmen-wir-stellen-uns-vor/ihr-team-der-hanse-interim-ansprechpartner-und-kontaktdaten/" target="_blank" rel="noopener">Ihr Team ↗</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <div class="wrap facts__in">
+    <div class="fact"><b>3.000+</b><span>ausgewählte, funktionserfahrene Interim Manager</span></div>
+    <div class="fact"><b>280+</b><span>Branchen im Netzwerk</span></div>
+    <div class="fact"><b>1:1</b><span>individuelle Betreuung ab dem ersten Kontakt</span></div>
+    <div class="fact"><b>AIMP</b><span>Definition des Interim Managements mitgestaltet</span></div>
+  </div>
+</div>
+
+<section class="sec" id="funktionen">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--red)">Funktionen</div>
+    <h2 class="h2 reveal">Für welche Aufgabe suchen Sie jemanden?</h2>
+    <p class="sub reveal">Wählen Sie eine Funktion. Sie sehen, wofür unsere Interim Manager typischerweise geholt werden.</p>
+    <div class="finder">
+      <div class="chips" role="group" aria-label="Funktion wählen">
+        <button class="chip" aria-pressed="true" data-k="0">Vorstand und Geschäftsführung</button>
+        <button class="chip" aria-pressed="false" data-k="1">Finanzen und Controlling</button>
+        <button class="chip" aria-pressed="false" data-k="2">Einkauf, Sales und Marketing</button>
+        <button class="chip" aria-pressed="false" data-k="3">Human Resources</button>
+        <button class="chip" aria-pressed="false" data-k="4">Produktion und Werk</button>
+        <button class="chip" aria-pressed="false" data-k="5">Technische Projektleitung</button>
+        <button class="chip" aria-pressed="false" data-k="6">CRO: Sanierung und Restrukturierung</button>
+      </div>
+      <div class="panel" id="panel" aria-live="polite">
+        <div class="panel__k">Interim Manager für</div>
+        <h3>Vorstand und Geschäftsführung</h3>
+        <p>Wenn an der Spitze plötzlich jemand fehlt, darf das Unternehmen nicht stehen bleiben. Ein Interim Manager übernimmt sofort die Verantwortung und führt mit natürlicher Autorität.</p>
+        <ul><li>Vakanz an der Spitze überbrücken</li><li>Strategische Neuausrichtung umsetzen</li><li>Nachfolge geordnet vorbereiten</li></ul>
+        <div class="panel__foot"><a class="btn btn--red" href="#kontakt">Passenden Manager anfragen</a><small>Aus über 3.000 Interim Managern</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec story" id="projekte">
+  <div class="wrap story__in">
+    <div class="story__img reveal"><img src="assets/story-fm.webp" alt="Digitaler Gebäudezwilling als Symbol für die Transformation im Facility Management" width="1400" height="906" loading="lazy"></div>
+    <div>
+      <div class="eyebrow">Projektstory</div>
+      <h2 class="h2 reveal">Digitalisierung braucht Struktur.</h2>
+      <p>Die Digitalisierung des Facility Managements eines großen Klinikums ist weit mehr als die Einführung neuer IT-Systeme. Ein erfahrener Interim Change Manager von HANSE Interim verband technologische Modernisierung mit organisatorischem Wandel.</p>
+      <div class="kpis">
+        <div class="kpi"><b>5</b><span>zentrale Handlungsfelder verbunden</span></div>
+        <div class="kpi"><b>9</b><span>Monate schneller: CAFM-Einführung</span></div>
+        <div class="kpi"><b>1</b><span>Fahrplan für die weitere Transformation</span></div>
+      </div>
+      <div class="links">
+        <a class="btn btn--violet" href="https://hanse-interimmanagement.de/praxis/digitalisierung-facility-management/" target="_blank" rel="noopener">Projektstory lesen</a>
+        <a class="btn btn--ghost" href="https://hanse-interimmanagement.de/wp-content/uploads/sites/19/2026/11/HANSE-Interim-Projektstory_Digitalisierung-im-Facility-Management.pdf" target="_blank" rel="noopener">Als PDF</a>
+        <a class="btn btn--ghost" href="https://hanse-interimmanagement.de/interim-manager-suche/erfolgreiche-projekte/" target="_blank" rel="noopener">Alle Projekte</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="warum">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--red)">Warum HANSE Interim</div>
+    <h2 class="h2 reveal">Objektiv. Umsetzungsstark. Und dann wieder weg.</h2>
+    <p class="sub reveal">Unsere Manager sind ausschließlich ihrer Aufgabe verpflichtet. Nach dem Mandat verlassen sie das Unternehmen, ihre Impulse bleiben.</p>
+    <div class="why">
+      <div class="card reveal"><div class="num">01</div><h3>Qualität ist unsere höchste Priorität</h3><p>Permanenter Zugriff auf über 3.000 ausgewählte, funktionserfahrene Interim Manager aus über 280 Branchen. So finden wir flexibel die bestmögliche Lösung für Ihr Unternehmen.</p></div>
+      <div class="card reveal"><div class="num">02</div><h3>Mehr als ein klassischer Provider</h3><p>Sofern erforderlich, greifen Sie auf die Expertise der gesamten HANSE Consulting Gruppe zu, mit etabliertem Netzwerk und langjähriger Erfahrung.</p></div>
+      <div class="card card--doc reveal"><img src="assets/onepager.webp" alt="Titelseite: HANSE Interim auf einen Blick" width="724" height="1024" loading="lazy"><div><h3>Auf einen Blick</h3><p>Alles Wichtige zu HANSE Interim auf einer Seite.</p><p style="margin-top:12px"><a href="https://hanse-interimmanagement.de/wp-content/uploads/sites/19/2026/11/HANSE-Interim-auf-einen-Blick.pdf" target="_blank" rel="noopener">PDF herunterladen ↗</a></p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec def">
+  <figure class="wrap def__in">
+    <div class="eyebrow">Definition</div>
+    <blockquote style="margin-top:22px">Interim Manager*innen sind führungserfahrene und umsetzungsstarke Problemlöser*innen. Sie stehen einem Unternehmen zeitnah für spezifische Aufgaben und auf begrenzte Zeit zur Verfügung.</blockquote>
+    <figcaption>Unter Mitwirkung von HANSE Interim verabschiedete Definition des <a href="https://www.aimp.de/" target="_blank" rel="noopener">AIMP</a> (Association of Interim Management Professionals).</figcaption>
+  </figure>
+</section>
+
+<section class="sec" id="aktuell">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--red)">Aktuell</div>
+    <h2 class="h2 reveal">Aus der Praxis.</h2>
+    <div class="posts">
+      <a class="post reveal" href="https://hanse-interimmanagement.de/aktuell/unternehmensberatung-interim-management/" target="_blank" rel="noopener"><img src="assets/blog-beratung.webp" alt="Beraten oder Verantwortung übernehmen" width="1400" height="913" loading="lazy"><div><time datetime="2026-12-03">3. Dezember 2026</time><h3>Beraten oder Verantwortung übernehmen?</h3><p>Warum klare Verantwortung wichtiger wird, wenn Beratung und Interim Management zusammenwachsen.</p><span class="more">Weiterlesen</span></div></a>
+      <a class="post reveal" href="https://hanse-interimmanagement.de/aktuell/nachhaltigkeit-interim-management/" target="_blank" rel="noopener"><img src="assets/blog-nachhaltigkeit.webp" alt="Interim Manager verlässt nach seinem Mandat einen Besprechungsraum" width="1400" height="933" loading="lazy"><div><time datetime="2026-11-19">19. November 2026</time><h3>Was bleibt, wenn der Interim Manager geht?</h3><p>Warum sich der Erfolg eines Mandats auch daran zeigt, was nach dem Abschied funktioniert.</p><span class="more">Weiterlesen</span></div></a>
+      <a class="post reveal" href="https://hanse-interimmanagement.de/praxis/digitalisierung-facility-management/" target="_blank" rel="noopener"><img src="assets/story-fm.webp" alt="Digitaler Gebäudezwilling" width="1400" height="906" loading="lazy"><div><time datetime="2026-11-05">5. November 2026</time><h3>Transformation im Facility Management eines Klinikums</h3><p>Wie ein Interim Change Manager Modernisierung und organisatorischen Wandel verband.</p><span class="more">Weiterlesen</span></div></a>
+      <a class="post reveal" href="https://hanse-interimmanagement.de/aktuell/private-equity-mittelstand-interim-management/" target="_blank" rel="noopener"><img src="assets/blog-pe.webp" alt="Private Equity trifft Familienunternehmen" width="1400" height="913" loading="lazy"><div><time datetime="2026-10-22">22. Oktober 2026</time><h3>Kapital eröffnet Möglichkeiten. Management macht sie nutzbar.</h3><p>Private Equity trifft Mittelstand: wenn Investoren und Familienunternehmen gemeinsam Zukunft gestalten.</p><span class="more">Weiterlesen</span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="kontakt">
+  <div class="wrap contact__in">
+    <div>
+      <div class="eyebrow">Kontakt</div>
+      <h2 class="h2" style="margin-top:14px">Sie brauchen jetzt Unterstützung?</h2>
+      <p class="sub">Rufen Sie uns an oder lassen Sie sich zurückrufen. Wir melden uns zu Ihrer Wunschzeit.</p>
+      <a class="tel" href="tel:+49403232600">+49 40 323260 0</a>
+      <a class="mail" href="mailto:info@hanse-interimmanagement.de">info@hanse-interimmanagement.de</a>
+      <div class="members"><span>Mitglied in</span><img src="assets/aimp.png" alt="AIMP" width="261" height="300" loading="lazy"><img src="assets/bvmw.png" alt="BVMW" width="300" height="110" loading="lazy"><img src="assets/ddim.png" alt="DDIM" width="300" height="141" loading="lazy"></div>
+    </div>
+    <form id="rueckruf">
+      <h3>Bitte rufen Sie mich zurück</h3>
+      <label>Ihr Name<input name="name" required autocomplete="name"></label>
+      <label>Ihre Telefonnummer<input name="tel" type="tel" required autocomplete="tel"></label>
+      <label>Ihr Thema<select name="thema"><option>Interim Management</option><option>Turnaround und Restrukturierung</option><option>Performance-Improvement</option><option>Mergers und Acquisition</option><option>Bewerbung</option><option>Sonstiges</option></select></label>
+      <div><label style="margin-bottom:8px">Ich bin bevorzugt erreichbar</label>
+        <div class="days"><label><input type="checkbox" value="Mo">Mo</label><label><input type="checkbox" value="Di">Di</label><label><input type="checkbox" value="Mi">Mi</label><label><input type="checkbox" value="Do">Do</label><label><input type="checkbox" value="Fr">Fr</label></div></div>
+      <label>Uhrzeit<select name="zeit"><option>vormittags 9:00 bis 12:00</option><option>nachmittags 12:00 bis 17:00</option></select></label>
+      <button class="btn btn--red" type="submit">Rückruf anfordern</button>
+      <small>Im Entwurf öffnet sich Ihr Mailprogramm. Hinweise zum Datenschutz: <a href="https://hanse-interimmanagement.de/datenschutzhinweise/" target="_blank" rel="noopener">Datenschutzhinweise</a>.</small>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© HANSE Interim Management GmbH, Hamburg</div>
+    <nav aria-label="Rechtliches"><a href="https://hanse-interimmanagement.de/impressum-kontakt-hanse-interim-management-gmbh/" target="_blank" rel="noopener">Impressum</a><a href="https://hanse-interimmanagement.de/datenschutzhinweise/" target="_blank" rel="noopener">Datenschutz</a><a href="hinweise.html">Über diesen Entwurf</a></nav>
+  </div>
+</footer>
+
+<div class="demobar" id="demobar">
+  <span>Redesign-Entwurf, kein offizieller Auftritt von <b>HANSE Interim</b>. <a href="hinweise.html">Was ist anders?</a><span class="demobar__sep">&middot;</span><a href="https://hanse-interimmanagement.de/" target="_blank" rel="noopener">Originalseite</a></span>
+  <button id="demoClose" aria-label="Hinweis schließen">&times;</button>
+</div>
+
+<script>
+const D=[
+ {t:"Vorstand und Geschäftsführung",p:"Wenn an der Spitze plötzlich jemand fehlt, darf das Unternehmen nicht stehen bleiben. Ein Interim Manager übernimmt sofort die Verantwortung und führt mit natürlicher Autorität.",l:["Vakanz an der Spitze überbrücken","Strategische Neuausrichtung umsetzen","Nachfolge geordnet vorbereiten"]},
+ {t:"Finanzen und Controlling",p:"Zahlen, auf die Sie sich verlassen können, auch wenn die Leitung gerade wechselt. Unsere Interim Manager bringen Erfahrung aus dem operativen Geschäft und der Problemanalyse mit.",l:["Finanzleitung auf Zeit","Controlling und Reporting neu aufstellen","Abschlüsse und Planung absichern"]},
+ {t:"Einkauf, Sales und Marketing",p:"Leitende Funktionen in den kaufmännischen Bereichen, besetzt mit Menschen, die Umsetzungskonzepte nicht nur schreiben, sondern umsetzen.",l:["Einkauf und Business Development","Vertrieb neu ausrichten","Marketing mit externem Blick"]},
+ {t:"Human Resources",p:"Veränderung gelingt mit Menschen. Ein Interim Manager mit hoher Sozialkompetenz begleitet Ihre Organisation durch Wandel und Vakanzen.",l:["Personalleitung auf Zeit","Veränderungsprozesse begleiten","Organisation weiterentwickeln"]},
+ {t:"Produktion und Werk",p:"Produktions- und Werksleiter auf Zeit sichern den laufenden Betrieb und heben Potenziale, wenn intern die Kapazität fehlt.",l:["Werksleitung überbrücken","Produktion stabilisieren","Prozesse verbessern"]},
+ {t:"Technische Projektleitung",p:"Projekte, die spezielles Know-how brauchen, führen Interim Manager mit Fachkompetenz und Führungsstärke ins Ziel. Wie im Klinikum, wo eine CAFM-Einführung neun Monate schneller gelang.",l:["Großprojekte steuern","Digitalisierung umsetzen","Fahrplan für die Transformation"]},
+ {t:"CRO: Sanierung und Restrukturierung",p:"Chief Restructuring Officers für Sanierung und Restrukturierung, auch in der Insolvenz. Objektiv, ausschließlich der Aufgabe verpflichtet.",l:["Turnaround einleiten","Restrukturierung führen","Auch in der Insolvenz"]}
+];
+const panel=document.getElementById('panel');
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed','false'));
+  c.setAttribute('aria-pressed','true');
+  const d=D[+c.dataset.k];
+  panel.querySelector('h3').textContent=d.t;
+  panel.querySelector('p').textContent=d.p;
+  panel.querySelector('ul').innerHTML=d.l.map(x=>'<li>'+x+'</li>').join('');
+  panel.classList.remove('fade');void panel.offsetWidth;panel.classList.add('fade');
+  if(innerWidth<1020)panel.scrollIntoView({behavior:'smooth',block:'nearest'});
+}));
+const b=document.getElementById('burger'),m=document.getElementById('mnav');
+b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Menü schließen':'Menü öffnen')});
+m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{m.classList.remove('open');b.setAttribute('aria-expanded','false')}));
+document.getElementById('demoClose').addEventListener('click',()=>document.getElementById('demobar').classList.add('hide'));
+document.getElementById('rueckruf').addEventListener('submit',e=>{e.preventDefault();const f=e.target;const tage=[...f.querySelectorAll('.days input:checked')].map(i=>i.value).join(', ');
+  location.href='mailto:info@hanse-interimmanagement.de?subject='+encodeURIComponent('Rückrufbitte: '+f.thema.value)+'&body='+encodeURIComponent('Name: '+f.name.value+'\nTelefon: '+f.tel.value+'\nThema: '+f.thema.value+'\nErreichbar: '+(tage||'egal')+', '+f.zeit.value)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
