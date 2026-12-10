@@ -15,6 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/favicon.png">
 <link rel="stylesheet" href="../assets/site.css?v=cf934348">
+<link rel="alternate" type="text/plain" title="llms.txt" href="../llms.txt">
 </head>
 <body class="hinweise">
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -56,7 +57,7 @@
 <div class="eyebrow">Redesign-Entwurf</div>
 <h1>Über diesen Entwurf.</h1>
 <p class="intro">Alle deutschen Seiten von HANSE Interim, neu gebaut: was anders ist, was gemessen wurde und was für den Live-Betrieb noch offen ist.</p>
-<nav class="toc" aria-label="Inhalt dieser Seite"><a href="#neu">01 Neu gebaut</a><a href="#skala">02 Ausbau-Skala</a><a href="#bestand">03 Bestand und Deckung</a><a href="#anders">04 Was ist anders</a><a href="#analyse">05 Gemessen</a><a href="#design">06 Design</a><a href="#technik">07 Technik und Sorgenfreiheit</a><a href="#warum">08 Warum ich</a><a href="#referenzen">09 Referenzen</a></nav>
+<nav class="toc" aria-label="Inhalt dieser Seite"><a href="#neu">01 Neu gebaut</a><a href="#skala">02 Ausbau-Skala</a><a href="#bestand">03 Bestand und Deckung</a><a href="#anders">04 Was ist anders</a><a href="#analyse">05 Gemessen</a><a href="#seo">06 SEO und KI-Suche</a><a href="#design">07 Design</a><a href="#technik">08 Technik und Sorgenfreiheit</a><a href="#warum">09 Warum ich</a><a href="#referenzen">10 Referenzen</a></nav>
 </div></section>
 <div class="wrap hw">
 <div class="note"><b>Bitte beachten:</b> Dies ist ein unverbindlicher Entwurf, für Suchmaschinen gesperrt und ausschließlich aus öffentlich verfügbaren Inhalten und Bildern der bestehenden Website gebaut. Er steht in keiner Verbindung zum offiziellen Auftritt von HANSE Interim, konkurriert nicht mit dem Original und wird auf Wunsch jederzeit entfernt. Formulare senden nichts an einen Server, sie öffnen nur Ihr Mailprogramm.</div>
@@ -128,7 +129,8 @@
 <tr><td>Videos</td><td data-l="Bisher">als YouTube-Einbettung</td><td data-l="Entwurf">laden erst nach Klick, vorher fließen keine Daten an YouTube</td></tr>
 <tr><td>Sitemap</td><td data-l="Bisher">sitemap.xml für Suchmaschinen</td><td data-l="Entwurf">dazu eine Sitemap-Seite für Menschen, nach Bereichen geordnet</td></tr>
 <tr><td>Sprachen</td><td data-l="Bisher">Flagge führt zur englischen Website</td><td data-l="Entwurf">Umschalter DE und EN; EN erklärt den Stand und führt zur bestehenden englischen Website</td></tr>
-<tr><td>Strukturierte Daten</td><td data-l="Bisher">Standard von Yoast</td><td data-l="Entwurf">auf der Startseite zusätzlich Ihr Unternehmen als Dienstleister mit Mitgliedschaften</td></tr>
+<tr><td>Strukturierte Daten</td><td data-l="Bisher">Standard von Yoast: Webseite, Website, Organisation, Brotkrumen</td><td data-l="Entwurf">jede Seite mit Ihrem Unternehmen als Dienstleister und Brotkrumen; 171 Beiträge als Blogbeitrag, 5 Team-Profile als Person, 4 Seiten mit FAQ-Daten</td></tr>
+<tr><td>llms.txt</td><td data-l="Bisher">nicht vorhanden</td><td data-l="Entwurf">vorhanden, mit 101 Kernseiten</td></tr>
 <tr><td>Bilder</td><td data-l="Bisher">JPEG und PNG</td><td data-l="Entwurf">WebP mit festen Maßen, nichts springt beim Laden</td></tr>
 </tbody></table></div></section>
 
@@ -137,7 +139,7 @@
 <div class="metrics">
 <div class="m"><b>Skript-Dateien</b><div class="v"><span class="old">17</span><span class="new">1</span></div></div>
 <div class="m"><b>Stylesheets</b><div class="v"><span class="old">16</span><span class="new">1</span></div></div>
-<div class="m"><b>HTML der Startseite</b><div class="v"><span class="old">274 KB</span><span class="new">29 KB</span></div></div>
+<div class="m"><b>HTML der Startseite</b><div class="v"><span class="old">274 KB</span><span class="new">30 KB</span></div></div>
 <div class="m"><b>Anfragen für HTML, JS, CSS</b><div class="v"><span class="old">34</span><span class="new">3</span></div></div>
 </div>
 <div class="aspects">
@@ -151,21 +153,45 @@
 <div class="note"><b>Warum das zählt:</b> Wer einen Interim Manager sucht, fragt heute nicht nur Google, sondern auch ChatGPT, Gemini oder Perplexity. Diese Dienste lesen Seiten, die klar gegliedert und mit Daten ausgezeichnet sind, und nennen deren Anbieter. Ein Provider mit 3.000 Managern und 280 Branchen hat genau die Inhalte, die dort gefragt sind.</div>
 </section>
 
-<section id="design"><div class="eyebrow">06 · Design</div><h2 class="h2">Ihre Marke bleibt, nur harmonisiert.</h2>
+<section id="seo"><div class="eyebrow">06 · SEO und KI-Suche</div><h2 class="h2">Gefunden werden, bei Google und bei der KI.</h2>
+<p class="sub">Wer einen Interim Manager sucht, fragt Google oder einen KI-Assistenten wie ChatGPT, Gemini oder Perplexity. Beide brauchen Seiten, die klar gegliedert und mit Daten ausgezeichnet sind.</p>
+<div class="two">
+<div class="card"><h3>Im Entwurf umgesetzt</h3><ul class="ok">
+<li>Titel, Beschreibung und Vorschaubild auf jeder Seite, eine Hauptüberschrift je Seite</li>
+<li>Strukturierte Daten auf allen 354 Inhaltsseiten: Ihr Unternehmen als Dienstleister mit Telefon, Mitgliedschaften und Muttergesellschaft, dazu der Pfad jeder Seite</li>
+<li>171 Blogbeiträge mit Datum, Schlagwörtern und Bild als Blogbeitrag ausgezeichnet</li>
+<li>5 Team-Profile als Person, mit Bezug zu HANSE Interim</li>
+<li>4 Seiten mit Fragen und Antworten als FAQ ausgezeichnet, zusammen 30 Fragen</li>
+<li>llms.txt: eine Übersicht für KI-Dienste mit 101 Kernseiten, nach Funktion, Branche und Bereich geordnet</li>
+<li>sitemap.xml und eine Sitemap-Seite für Menschen</li>
+<li>251 Verweise auf alte Adressen repariert, keine Sackgassen mehr</li>
+<li>schnell geladen: eine Datei je Art statt 17 Skripten und 16 Stylesheets</li>
+</ul></div>
+<div class="card"><h3>Für den Live-Betrieb</h3><ul class="open">
+<li>Für Suchmaschinen freigeben: Im Entwurf ist jede Seite bewusst gesperrt</li>
+<li>llms.txt und robots.txt an die Wurzel Ihrer Domain legen</li>
+<li>bestehende Adressen beibehalten oder sauber weiterleiten, damit kein Ranking verloren geht</li>
+<li>Search Console und Bing Webmaster einrichten, Sitemap einreichen</li>
+<li>Funktions- und Branchenseiten als Leistung auszeichnen</li>
+<li>englische Fassung mit Sprachverweisen (hreflang)</li>
+</ul></div>
+</div></section>
+
+<section id="design"><div class="eyebrow">07 · Design</div><h2 class="h2">Ihre Marke bleibt, nur harmonisiert.</h2>
 <div class="ds"><div class="sw"><i style="background:#4f2d7f"></i><span>HANSE-Violett<br><code>#4f2d7f</code></span></div><div class="sw"><i style="background:#1c0f30"></i><span>Nachtviolett<br><code>#1c0f30</code></span></div><div class="sw"><i style="background:#e92841"></i><span>HANSE-Rot<br><code>#e92841</code></span></div><div class="sw"><i style="background:#f6f3ee"></i><span>Papier<br><code>#f6f3ee</code></span></div><div class="sw"><i style="background:#e3ded7"></i><span>Sand<br><code>#e3ded7</code></span></div></div>
 <div class="two">
 <div class="card"><h3>Schrift</h3><p>Eine klare Schrift ohne Serifen, nah an Ihrem Logo, kräftig gesetzt. Sie ist auf jedem Rechner sofort da, ohne Nachladen.</p></div>
 <div class="card"><h3>Das Radar aus Ihrem Logo</h3><p>Die Kreise Ihres Logos laufen als ruhiges Radar durch die Seite: im Kopf, im Funktionsfinder und beim Kontakt. Das Bild dahinter: Wir orten den passenden Manager.</p></div>
 </div></section>
 
-<section id="technik"><div class="eyebrow">07 · Technik und Sorgenfreiheit</div><h2 class="h2">Kein Risiko, nichts geht verloren.</h2>
+<section id="technik"><div class="eyebrow">08 · Technik und Sorgenfreiheit</div><h2 class="h2">Kein Risiko, nichts geht verloren.</h2>
 <div class="two">
 <div class="card"><h3>Heute</h3><p>WordPress mit dem Theme Astra, Blöcken von Spectra, Yoast SEO, Contact Form 7, MailPoet und Matomo.</p></div>
 <div class="card"><h3>Der Weg</h3><p>Der neue Auftritt läuft zuerst parallel. Der bestehende bleibt unangetastet, wird vollständig gesichert und ist auch nach der Umstellung jederzeit wiederherstellbar. Umgeschaltet wird erst, wenn Sie es freigeben.</p></div>
 </div>
 <p class="sub">Ausbau in Stufen: Redaktionssystem, Newsletter, datensparsame Statistik und ein Anfrage-Assistent kommen dazu, wenn Sie sie brauchen, von kostenfrei über nutzungsbasiert bis zu einer kleinen Monatsgebühr.</p></section>
 
-<section id="warum"><div class="eyebrow">08 · Warum gerade ich</div><h2 class="h2">Ich kenne Ihr Geschäft von der anderen Seite.</h2>
+<section id="warum"><div class="eyebrow">09 · Warum gerade ich</div><h2 class="h2">Ich kenne Ihr Geschäft von der anderen Seite.</h2>
 <p class="sub">Ich bin selbst Interim Manager. Ich weiß, wie Unternehmen einen Provider suchen und wie Manager eine Anfrage lesen.</p>
 <div class="four">
 <div class="card"><div class="num">01</div><h3>Fester Preis, keine Überraschungen</h3><p>Sie kennen den Preis vorher. Fest heißt fest.</p></div>
@@ -174,7 +200,7 @@
 <div class="card"><div class="num">04</div><h3>Die Seite gehört Ihnen</h3><p>Volle Nutzungsrechte, kein Abo-Zwang, kein Nachverkauf durch die Hintertür.</p></div>
 </div></section>
 
-<section id="referenzen"><div class="eyebrow">09 · Referenzen</div><h2 class="h2">Weitere Seiten, die ich gebaut habe.</h2>
+<section id="referenzen"><div class="eyebrow">10 · Referenzen</div><h2 class="h2">Weitere Seiten, die ich gebaut habe.</h2>
 <div class="refs">
 <div class="ref"><img src="../assets/refs/akyol.webp" alt="Startseite von akyol.de" width="640" height="400" loading="lazy"><div><h3>akyol.de</h3><p>Meine eigene Website: Interim Management, Blog und Vorträge.</p><a href="https://www.akyol.de" target="_blank" rel="noopener">Live ansehen ↗</a><div class="ex"><a href="https://akyol.de/presentations/ki-gestern-heute-morgen/" target="_blank" rel="noopener">↗ KI: gestern, heute, morgen</a><a href="https://akyol.de/presentations/ki-arbeitsarchitektur/" target="_blank" rel="noopener">↗ KI als Arbeitsarchitektur</a></div></div></div>
 <div class="ref"><img src="../assets/refs/core-form.webp" alt="Startseite von core-form.de" width="640" height="400" loading="lazy"><div><h3>core:form</h3><p>Pilates-Studio: Kurse, Preise, Kontakt.</p><a href="https://www.core-form.de" target="_blank" rel="noopener">Live ansehen ↗</a></div></div>
