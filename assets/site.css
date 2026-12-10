@@ -601,3 +601,13 @@ footer{padding:56px 0 34px}
 .mnav__foot{padding-top:12px}
 a.btn.mnav__cta{border-radius:16px;padding:14px 20px}
 .mnav__foot{padding-top:28px}
+/* Knöpfe abgerundet statt rund; Ecken mit stetigem Krümmungsverlauf (Squircle), wo der Browser es kann */
+:root{--r-btn:14px;--r-card:22px}
+.btn,a.btn.nav__cta,a.btn.mnav__cta,.lang,.fchip,.pager a,.pager span,.tags a,.mnav__pills a,.totop,.results a,.fsearch input,.bigsearch input,.toc a,.chip,.cform input,.cform select,.cform textarea,form input,form select,.days label{border-radius:var(--r-btn)!important}
+.demobar{border-radius:18px!important}
+@supports (corner-shape:squircle){
+  .btn,a.btn.nav__cta,a.btn.mnav__cta,.lang,.fchip,.pager a,.pager span,.tags a,.mnav__pills a,.totop,.results a,.fsearch input,.bigsearch input,.toc a,.chip,.cform input,.cform select,.cform textarea,form input,form select,.days label{border-radius:calc(var(--r-btn) * 1.9)!important;corner-shape:squircle}
+  .demobar{border-radius:34px!important;corner-shape:squircle}
+  .card,.panel,.post,.ibox,.cform,.prose .cover,.story__img,.kpi,.m,.sw,.ref,.who,.note,.pn,.smap,.tbl,.prose details,.yt,.side a,form{corner-shape:squircle}
+  .card,.panel,.post,.ibox,.cform,.prose .cover,.story__img,.ref,.who,form{border-radius:calc(var(--r-card) * 1.8)!important}
+}
