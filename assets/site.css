@@ -580,3 +580,10 @@ footer{padding:56px 0 34px}
 .btn:hover{transform:none;filter:brightness(1.08)}
 .nav .na[data-zweig],.nav .na[aria-current="page"]{border-bottom-width:3px}
 .post .ph img{object-position:50% 25%}
+.mnav .ma{padding:10px 0}
+.mnav__foot{padding-top:16px}
+.mnav .ma{padding:9px 0;font-size:clamp(19px,5.2vw,23px)}
+.mnav__scroll{padding-top:4px}
+.mnav__pills a{padding:8px 12px;font-size:14px}
+.mnav .ma span{min-width:24px}
+@media(max-width:1020px){.nav__mob .lang{padding:5px 8px;gap:5px}}
