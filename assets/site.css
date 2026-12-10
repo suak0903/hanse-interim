@@ -597,3 +597,6 @@ footer{padding:56px 0 34px}
 .mnav__ul{flex:0 0 auto;justify-content:flex-start;margin-top:clamp(8px,3dvh,28px)}
 .mnav__foot{padding-top:18px;margin-top:auto}
 .mnav__foot{margin-top:0}
+.mnav__ul{margin-top:4px}
+.mnav__foot{padding-top:12px}
+a.btn.mnav__cta{border-radius:16px;padding:14px 20px}
