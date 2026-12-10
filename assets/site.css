@@ -610,4 +610,11 @@ a.btn.mnav__cta{border-radius:16px;padding:14px 20px}
   .demobar{border-radius:34px!important;corner-shape:squircle}
   .card,.panel,.post,.ibox,.cform,.prose .cover,.story__img,.kpi,.m,.sw,.ref,.who,.note,.pn,.smap,.tbl,.prose details,.yt,.side a,form{corner-shape:squircle}
   .card,.panel,.post,.ibox,.cform,.prose .cover,.story__img,.ref,.who,form{border-radius:calc(var(--r-card) * 1.8)!important}
+  img,.ibox__img img,.card--doc img,.prose img,.leadimg img,.gallery img{corner-shape:squircle}
 }
+/* Konzentrische Radien: inneres Element = Radius der Box minus Innenabstand */
+.ibox{--pad:24px}
+.ibox__img img{border-radius:max(6px,calc(var(--r-card) - var(--pad)))!important}
+@supports (corner-shape:squircle){.ibox__img img{border-radius:calc(var(--r-card) * 1.8 - var(--pad))!important}}
+.panel .btn,.contact .cform .btn,.cform .btn{border-radius:var(--r-btn)!important}
+.demobar button{border-radius:10px}
