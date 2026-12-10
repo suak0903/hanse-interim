@@ -588,3 +588,7 @@ footer{padding:56px 0 34px}
 .mnav .ma span{min-width:24px}
 @media(max-width:1020px){.nav__mob .lang{padding:5px 8px;gap:5px}}
 @media(max-width:359px){.nav__logo{width:170px;height:26px}.nav__logo img{height:26px}.nav__mob{gap:6px}.nav__mob .lang span{display:none}.nav__mob .lang{padding:5px 7px}}
+.lang{flex:none;white-space:nowrap}
+.mnav__pills{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.mnav__pills a{flex-direction:column;justify-content:center;gap:5px;padding:10px 4px;border-radius:16px;font-size:13px;text-align:center}
+@media(max-width:339px){.mnav__pills a span{display:block}}
